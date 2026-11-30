@@ -7,10 +7,6 @@ the saved block's fields; every such change is listed here.
 
 ## [Unreleased]
 
-### Changed
-
-- `ChartNode` and the `styles` option are typed from enarratio-astro's `ChartSpec` and `Styles`.
-
 ## [0.7.0] - 2026-11-25
 
 ### Changed

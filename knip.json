@@ -6,6 +6,8 @@
     // The demo site's dependencies.
     "@astrojs/node",
     "@fontsource/schibsted-grotesk",
-    "capsomer"
+    "capsomer",
+    // Imported by enarratio-emdash's Chart.astro frontmatter, which Knip does not read in this workspace.
+    "enarratio-astro"
   ]
 }

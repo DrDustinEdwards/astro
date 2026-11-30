@@ -1,15 +1,35 @@
 import type { PortableTextBlockConfig } from "emdash";
-import type { ChartSpec } from "enarratio-astro";
 
 /** The Portable Text `_type` of a chart block, and the key of its renderer. */
 export const BLOCK_TYPE = "enarratioChart";
 
 /** A saved Chart block: the editor form's values, every one optional until the chart is drawn. */
-export interface ChartNode extends Partial<Omit<ChartSpec, "type" | "data" | "id">> {
+export interface ChartNode {
   readonly _type: string;
   readonly _key?: string;
   readonly chart?: string;
+  readonly title?: string;
+  readonly subtitle?: string;
+  readonly alt?: string;
+  readonly caption?: string;
+  readonly notes?: string;
+  readonly source?: string;
+  readonly sourceHref?: string;
+  readonly byline?: string;
   readonly data?: string;
+  readonly x?: string;
+  readonly y?: string;
+  readonly series?: string;
+  readonly value?: string;
+  readonly xLabel?: string;
+  readonly yLabel?: string;
+  readonly xUnit?: string;
+  readonly yUnit?: string;
+  readonly layout?: string;
+  readonly orientation?: string;
+  readonly scale?: string;
+  readonly regression?: boolean;
+  readonly lang?: string;
   readonly interactive?: boolean;
 }
 
