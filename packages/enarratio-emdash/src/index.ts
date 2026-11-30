@@ -9,6 +9,7 @@
  */
 import type { PluginDescriptor, ResolvedPlugin } from "emdash";
 import { definePlugin } from "emdash";
+import type { Styles } from "enarratio-astro";
 import { chartBlock } from "./block.js";
 
 export { BLOCK_TYPE, type ChartNode, chartBlock } from "./block.js";
@@ -19,14 +20,8 @@ const ID = "enarratio";
 
 /** Options for {@link enarratioPlugin}. */
 export interface EnarratioPluginOptions {
-  /**
-   * The CSS the plugin writes, once per page with a chart:
-   * - `"theme"` (default): Enarratio's default theme, colors and rules, light and dark.
-   * - `"base"`: the rules without colors or fonts, for a site whose own tokens define the
-   *   `--enarratio-*` properties (Capsomer's tokens do).
-   * - `"none"`: nothing; the site includes Enarratio's stylesheet itself.
-   */
-  readonly styles?: "theme" | "base" | "none";
+  /** The CSS written once per page with a chart, as enarratio-astro's `styles`. Default `"theme"`. */
+  readonly styles?: Styles;
 }
 
 const COMPONENTS = {

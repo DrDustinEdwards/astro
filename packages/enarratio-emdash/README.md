@@ -115,10 +115,8 @@ custom properties.
 ## How it draws
 
 The block is rendered by [enarratio-astro](https://github.com/DrDustinEdwards/astro/tree/main/packages/enarratio-astro#readme)'s `Chart` component, so a chart
-saved in EmDash looks the same as one in an Astro page or a Markdown file. Bar, line and area
-charts are drawn by `enarratio/lite`, which builds the SVG as a string with no DOM, the cheapest
-render on Cloudflare Workers. Scatter plots and heatmaps load `enarratio/plot` (Observable Plot and
-linkedom) only on a page that has one.
+saved in EmDash looks the same as one in an Astro page or a Markdown file, and costs the same to
+render.
 
 Development, the demo site and releases: the [repository README](https://github.com/DrDustinEdwards/astro#readme).
 
