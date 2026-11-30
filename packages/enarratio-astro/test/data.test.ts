@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { parseTable, tableFromRows } from "../src/data.ts";
 
-// The parser is the one piece of tricky logic: editors paste from spreadsheets and type CSV by hand.
 describe("parseTable", () => {
   it("reads quoted CSV, grouped numbers and empty cells", () => {
     const { columns, rows } = parseTable('name,count\n"Smith, J.",1\n"He said ""hi""",\n');

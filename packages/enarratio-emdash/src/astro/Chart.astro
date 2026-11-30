@@ -13,34 +13,17 @@ interface Props extends StyleOptions {
   node: ChartNode;
 }
 
-const { node, ...style } = Astro.props;
+const {
+  node: { _type, _key, chart, data, interactive, ...fields },
+  ...style
+} = Astro.props;
 ---
 
 <Chart
-  type={node.chart}
-  data={node.data ?? ""}
-  alt={node.alt}
-  title={node.title}
-  subtitle={node.subtitle}
-  caption={node.caption}
-  notes={node.notes}
-  source={node.source}
-  sourceHref={node.sourceHref}
-  byline={node.byline}
-  x={node.x}
-  y={node.y}
-  series={node.series}
-  value={node.value}
-  xLabel={node.xLabel}
-  yLabel={node.yLabel}
-  xUnit={node.xUnit}
-  yUnit={node.yUnit}
-  layout={node.layout}
-  orientation={node.orientation}
-  scale={node.scale}
-  regression={node.regression}
-  lang={node.lang}
-  id={node._key ? `chart-${node._key}` : undefined}
-  interactive={node.interactive === true}
+  {...fields}
+  type={chart}
+  data={data ?? ""}
+  id={_key ? `chart-${_key}` : undefined}
+  interactive={interactive === true}
   {...style}
 />
