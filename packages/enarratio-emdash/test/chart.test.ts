@@ -21,7 +21,8 @@ describe("the Chart block", () => {
   );
 
   it("draws a saved block from every field the editor form stores", async () => {
-    // Every action_id in the form, so a renamed field that the renderer no longer reads shows here.
+    // Every action_id in the form. Sites' saved content holds these names, so a rename fails here and needs
+    // the renderer to keep reading the old name.
     const node = {
       _type: BLOCK_TYPE,
       _key: "k1",
