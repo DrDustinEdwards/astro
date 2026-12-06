@@ -1,6 +1,10 @@
 {
   "name": "astro-packages",
   "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "workspaces": [
     "packages/enarratio-astro",
     "packages/enarratio-emdash"
