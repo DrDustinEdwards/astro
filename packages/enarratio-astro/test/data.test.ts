@@ -16,6 +16,9 @@ describe("parseTable", () => {
   it("reads a spreadsheet paste (tabs) and semicolon files, and ignores a trailing delimiter", () => {
     expect(parseTable("year\tvalue\r\n2024\t3.5\r\n").rows).toEqual([{ year: 2024, value: 3.5 }]);
     expect(parseTable("a;b\n1;x;\n").rows).toEqual([{ a: 1, b: "x" }]);
+    // Blank lines ahead of the header do not hide its delimiter.
+    expect(parseTable("\n\na;b\n1;x\n").rows).toEqual([{ a: 1, b: "x" }]);
+    expect(parseTable("\ny\tv\n2024\t3\n").rows).toEqual([{ y: 2024, v: 3 }]);
   });
 
   it("keeps a column named __proto__ as data", () => {

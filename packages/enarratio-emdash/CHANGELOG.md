@@ -7,6 +7,10 @@ the saved block's fields; every such change is listed here.
 
 ## [Unreleased]
 
+### Changed
+
+- `engines.node` is 22.23.4 or later, what Astro 7.4.x itself requires.
+
 ## [0.7.0] - 2026-11-25
 
 ### Changed

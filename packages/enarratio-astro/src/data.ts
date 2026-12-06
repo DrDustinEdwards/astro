@@ -28,7 +28,9 @@ function cell(raw: string): Cell {
  * otherwise whichever of comma and semicolon appears more often outside quotes in that row.
  */
 function delimiter(text: string): string {
-  const header = text.slice(0, text.search(/\r?\n|$/));
+  // The first row with anything in it: a paste may open with blank lines, which parseTable skips too.
+  const body = text.trimStart();
+  const header = body.slice(0, body.search(/\r?\n|$/));
   if (header.includes("\t")) return "\t";
   const unquoted = header.replace(/"[^"]*"/g, "");
   const count = (c: string) => unquoted.split(c).length - 1;

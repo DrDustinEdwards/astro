@@ -7,6 +7,14 @@ every such change is listed here.
 
 ## [Unreleased]
 
+### Fixed
+
+- Data that opens with blank lines is read with the delimiter of its header row. Before, a semicolon or tab file with a blank first line was read as comma-separated.
+
+### Changed
+
+- `engines.node` is 22.23.4 or later, what Astro 7.4.x itself requires. Draws with Enarratio 0.17.3.
+
 ## [0.7.0] - 2026-11-25
 
 ### Changed
