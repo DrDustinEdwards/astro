@@ -7,6 +7,8 @@ every such change is listed here.
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-06
+
 ### Fixed
 
 - Data that opens with blank lines is read with the delimiter of its header row. Before, a semicolon or tab file with a blank first line was read as comma-separated.

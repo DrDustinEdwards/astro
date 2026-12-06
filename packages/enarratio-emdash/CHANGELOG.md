@@ -7,9 +7,11 @@ the saved block's fields; every such change is listed here.
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-06
+
 ### Changed
 
-- `engines.node` is 22.23.4 or later, what Astro 7.4.x itself requires.
+- `engines.node` is 22.23.4 or later, what Astro 7.4.x itself requires. Draws with enarratio-astro 0.7.1.
 
 ## [0.7.0] - 2026-11-25
 
