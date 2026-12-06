@@ -10,7 +10,7 @@ by Dustin Edwards. Each is published to npm on its own.
 
 ## Development
 
-Node.js 22.23.4 or later (`.nvmrc` has the version CI uses).
+Node.js 22.23.4 or later. `engines` is a range, here and in each package, because these are libraries that sites on several Node versions install; `.nvmrc` pins the one version, 26.13.1, that CI and releases run.
 
 ```sh
 npm ci
