@@ -7,6 +7,12 @@ every such change is listed here.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-12
+
+### Changed
+
+- The public API is now stable: the options, exports and output are covered by Semantic Versioning, and a breaking change needs a new major version. No code changes in this release.
+
 ## [0.7.1] - 2026-12-06
 
 ### Fixed

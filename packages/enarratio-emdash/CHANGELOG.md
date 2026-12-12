@@ -7,6 +7,12 @@ the saved block's fields; every such change is listed here.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-12
+
+### Changed
+
+- The public API is now stable and covered by Semantic Versioning. No code changes in this release. Depends on enarratio-astro 1.0.0.
+
 ## [0.7.1] - 2026-12-06
 
 ### Changed
