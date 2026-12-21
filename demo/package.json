@@ -9,12 +9,12 @@
     "start": "node ./dist/server/entry.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "11.2.0",
+    "@astrojs/node": "11.2.1",
     "@astrojs/react": "7.1.10",
     "@fontsource/schibsted-grotesk": "5.3.1",
-    "astro": "7.5.1",
+    "astro": "7.5.2",
     "capsomer": "github:DrDustinEdwards/capsomer#v1.4.0",
-    "emdash": "1.7.1",
+    "emdash": "1.8.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
