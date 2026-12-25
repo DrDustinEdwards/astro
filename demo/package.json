@@ -13,7 +13,7 @@
     "@astrojs/react": "7.1.10",
     "@fontsource/schibsted-grotesk": "5.3.1",
     "astro": "7.5.2",
-    "capsomer": "github:DrDustinEdwards/capsomer#v2.2.0",
+    "capsomer": "github:DrDustinEdwards/capsomer#v2.2.1",
     "emdash": "1.8.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
