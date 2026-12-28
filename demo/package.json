@@ -9,17 +9,17 @@
     "start": "node ./dist/server/entry.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "11.2.1",
-    "@astrojs/react": "7.1.10",
+    "@astrojs/node": "11.2.2",
+    "@astrojs/react": "7.1.11",
     "@fontsource/schibsted-grotesk": "5.3.1",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "capsomer": "github:DrDustinEdwards/capsomer#v2.2.2",
     "emdash": "1.8.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@astrojs/markdown-satteri": "0.5.0"
+    "@astrojs/markdown-satteri": "0.5.1"
   },
   "overrides": {
     "zod": "4.6.7"
