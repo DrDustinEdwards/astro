@@ -11,7 +11,6 @@
   "dependencies": {
     "@astrojs/node": "11.2.2",
     "@astrojs/react": "7.1.11",
-    "@fontsource/schibsted-grotesk": "5.3.1",
     "astro": "7.5.3",
     "capsomer": "github:DrDustinEdwards/capsomer#v2.2.2",
     "emdash": "1.8.0",
