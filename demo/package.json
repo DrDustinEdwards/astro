@@ -12,7 +12,7 @@
     "@astrojs/node": "11.2.2",
     "@astrojs/react": "7.1.11",
     "astro": "7.5.3",
-    "capsomer": "github:DrDustinEdwards/capsomer#v2.2.3",
+    "capsomer": "github:DrDustinEdwards/capsomer#v3.0.0",
     "emdash": "1.8.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
